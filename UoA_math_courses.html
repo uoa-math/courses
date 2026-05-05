@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maths courses at the University of Auckland</title>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            /*background-color: #f4f4f9;*/
+            padding: 40px;
+            line-height: 1.5;
+        }
+
+        /* The Grid Container */
+        .grid-container {
+            display: grid;
+            /* Creates 3 columns that adjust based on screen size */
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            /* The "Space, not lines" requirement */
+            gap: 24px; 
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Individual Grid Cells */
+        .grid-cell {
+            background: white;
+            padding: 10px;
+			border-bottom: 1px solid #e0e0e0; 
+            transition: transform 0.2s ease;
+            text-decoration: none; /* Removes underline from link */
+            color: inherit;       /* Keeps text color black */
+            display: block;        /* Makes the whole cell clickable */
+        }
+
+        .grid-cell:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0,0,0,0.1);
+        }
+
+        .grid-cell h3 {
+			margin: 0;
+			padding-bottom: 0px;
+			/* Ensure a consistent height even if text is only 1 line */
+			line-height: 1.2em; /* Adjust this to your font preference */
+			height: 3.4em;      
+            font-size: 1rem;
+        }
+		
+
+        /* The 3-line Truncation Logic */
+        .truncated-text {
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            font-size: 0.95rem;
+            color: #636e72;
+        }
+
+        .file-link {
+            display: inline-block;
+            margin-top: 15px;
+            font-weight: 600;
+            color: #0984e3;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+        }
+		
+		/* Forced Row Break Divider */
+		.row-break {
+			grid-column: 1 / -1; /* Spans the full width of the grid */
+			height: 0;
+			margin: -25px 0;      /* Adds vertical space around the blue line */
+			border-top: 2px solid #0066cc; /* The blue horizontal line */
+		}
+    </style>
+</head>
+<body>
+
+    <div class="grid-container">
+        
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20102" class="grid-cell" target="_blank">
+            <h3>MATHS 102 - Functioning in Mathematics</h3>
+            <p class="truncated-text">
+                An introduction to calculus that builds mathematical skills and develops conceptual thinking. MATHS 102 works as a refresher course for those who haven’t studied Mathematics for some time, a confidence builder for those lacking Mathematical confidence and a preparation course for further study in Mathematics.
+            </p>
+        </a>
+		
+		<a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20108" class="grid-cell" target="_blank">
+            <h3>MATHS 108 - General Mathematics 1</h3>
+            <p class="truncated-text">
+                An introduction to calculus that builds mathematical skills and develops conceptual thinking. MATHS 102 works as a refresher course for those who haven’t studied Mathematics for some time, a confidence builder for those lacking Mathematical confidence and a preparation course for further study in Mathematics.
+            </p>
+        </a>
+
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20110" class="grid-cell" target="_blank">
+            <h3>MATHS 110 - Mathematics for Natural Sciences</h3>
+            <p class="truncated-text">
+                A general entry to Mathematics for the natural sciences, following Year 13 Mathematics. Covers selected topics in algebra and calculus and their application to chemistry, biology and other natural sciences.
+            </p>
+        </a>
+		
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20120" class="grid-cell" target="_blank">
+            <h3>MATHS 120 - Algebra</h3>
+            <p class="truncated-text">
+                A foundation for further mathematics courses, essential for students intending to major in Mathematics, Applied Mathematics, Statistics or Physics, or who want a strong mathematical component to their degree. Develops skills and knowledge in linear algebra, together with an introduction to mathematical language and reasoning, including complex numbers, induction and combinatorics.
+            </p>
+        </a>
+		
+		<a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20130" class="grid-cell" target="_blank">
+            <h3>MATHS 130 - Calculus</h3>
+            <p class="truncated-text">
+                A foundation for further mathematics courses, essential for students intending to major in Mathematics, Applied Mathematics, Statistics or Physics, or who want a strong mathematical component to their degree. Develops skills and knowledge in calculus of functions of a single variable.
+            </p>
+        </a>
+
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20162" class="grid-cell" target="_blank">
+            <h3>MATHS 162 - Computational Mathematics</h3>
+            <p class="truncated-text">
+                An introduction to computational mathematics and programming in MATLAB. The course will introduce some basic concepts in computational mathematics and give applications that include cryptography, difference equations, stochastic modelling, graph theory and Markov chains.
+            </p>
+        </a>
+		
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20199" class="grid-cell" target="_blank">
+            <h3>MATHS 199 - Advancing in Mathematics</h3>
+            <p class="truncated-text">
+                An introduction to University level mathematics, for high-achieving students currently at high school. The numerical computing environment MATLAB is used to study beautiful mathematics from algebra, analysis, applied mathematics and combinatorics. Students will learn to write mathematical proofs and create mathematical models to find solutions to real-world problems.
+            </p>
+        </a>
+
+		<!-- THE ROW BREAK -->
+        <!-- This forces whatever comes next to start on a new line -->
+        <div class="row-break"></div>
+	
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20208" class="grid-cell" target="_blank">
+            <h3>MATHS 208 - General Mathematics 2</h3>
+            <p class="truncated-text">
+                This sequel to MATHS 108 features applications from the theory of multi-variable calculus, linear algebra and differential equations to real-life problems in statistics, economics, finance, computer science and operations research.
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20221" class="grid-cell" target="_blank">
+            <h3>MATHS 221 - Algebra 2</h3>
+            <p class="truncated-text">
+                Follows directly from MATHS 120. Develops further skills and knowledge in advanced linear algebra and important applications. A foundation for further mathematics courses, essential for students who want a strong mathematical component to their degree. 
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20231" class="grid-cell" target="_blank">
+            <h3>MATHS 231 - Calculus 2</h3>
+            <p class="truncated-text">
+                Follows directly from MATHS 130. Develops further skills and knowledge in calculus and introduces multivariable calculus. A foundation for further mathematics courses, essential for students who want a strong mathematical component to their degree. 
+            </p>
+        </a>
+		
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20260" class="grid-cell" target="_blank">
+            <h3>MATHS 260 - Differential Equations</h3>
+            <p class="truncated-text">
+                The study of differential equations is central to mathematical modelling of systems that change. This course develops methods for understanding the behaviour of solutions to ordinary differential equations. Qualitative and elementary numerical methods for obtaining information about solutions are discussed, as well as some analytical techniques for finding exact solutions in certain cases. Some applications of differential equations to scientific modelling are discussed. A core course for Applied Mathematics. 
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20270" class="grid-cell" target="_blank">
+            <h3>MATHS 270 - Numerical Computation</h3>
+            <p class="truncated-text">
+                Many mathematical models occurring in Science and Engineering cannot be solved exactly using algebra and calculus. Students are introduced to computer-based methods that can be used to find approximate solutions to these problems. The methods covered in the course are powerful yet simple to use. This is a core course for students who wish to advance in Applied Mathematics.
+            </p>
+        </a>
+		
+		<!-- THE ROW BREAK -->
+        <!-- This forces whatever comes next to start on a new line -->
+        <div class="row-break"></div>
+		
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20302" class="grid-cell" target="_blank">
+            <h3>MATHS 302 - Perspectives in Mathematics Education</h3>
+            <p class="truncated-text">
+                For people interested in thinking about the social, cultural, political, economic, historical, technological and theoretical ideas that influence mathematics education, who want to understand the forces that shaped their own mathematics education, or who are interested in teaching. Students will develop their ability to communicate ideas in essay form. Recommended preparation: At least 45 points from courses in Mathematics or Statistics.
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20315" class="grid-cell" target="_blank">
+            <h3>MATHS 315 - Mathematical Logic</h3>
+            <p class="truncated-text">
+                Logic addresses the foundations of mathematical reasoning. It models the process of mathematical proof by providing a setting and the rules of deduction. This course builds a basic understanding of first order predicate logic, introduces model theory and demonstrates how models of a first order system relate to mathematical structures. Recommended for high level computer science or mathematical logic.
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20320" class="grid-cell" target="_blank">
+            <h3>MATHS 320 - Algebraic Structures</h3>
+            <p class="truncated-text">
+               This is a framework for a unified treatment of many different mathematical structures. It concentrates on the fundamental notions of groups, rings and fields. The abstract descriptions are accompanied by numerous concrete examples. Applications abound: symmetries, geometry, coding theory, cryptography and many more. This course is recommended for those planning graduate study in pure mathematics.
+            </p>
+        </a>
+		
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20326" class="grid-cell" target="_blank">
+            <h3>MATHS 326 - Combinatorics</h3>
+            <p class="truncated-text">
+               Combinatorics is a branch of mathematics that studies collections of objects that satisfy specified criteria. An important part of combinatorics is graph theory, which is now connected to other disciplines including bioinformatics, electrical engineering, molecular chemistry and social science. The use of combinatorics in solving counting and construction problems is covered using topics that include algorithmic graph theory, codes and incidence structures, and combinatorial complexity.
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20328" class="grid-cell" target="_blank">
+            <h3>MATHS 328 - Algebra and Applications</h3>
+            <p class="truncated-text">
+            The goal of this course is to show the power of algebra and number theory in the real world. It concentrates on concrete objects like polynomial rings, finite fields, groups of points on elliptic curves, studies their elementary properties and shows their exceptional applicability to various problems in information technology including cryptography, secret sharing, and reliable transmission of information through an unreliable channel.
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20332" class="grid-cell" target="_blank">
+            <h3>MATHS 332 - Real Analysis</h3>
+            <p class="truncated-text">
+            A standard course for every student intending to advance in pure mathematics. It develops the foundational mathematics underlying calculus, it introduces a rigorous approach to continuous mathematics and fosters an understanding of the special thinking and arguments involved in this area. The main focus is analysis in one real variable with the topics including real fields, limits and continuity, Riemann integration and power series.
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20333" class="grid-cell" target="_blank">
+            <h3>MATHS 333 - Analysis in Higher Dimensions</h3>
+            <p class="truncated-text">
+            By selecting the important properties of distance many different mathematical contexts are studied simultaneously in the framework of metric and normed spaces. This course examines carefully the ways in which the derivative generalises to higher dimensional situations. These concepts lead to precise studies of continuity, fixed points and the solution of differential equations. A recommended course for all students planning to advance in pure mathematics.
+            </p>
+        </a>
+		
+
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20340" class="grid-cell" target="_blank">
+            <h3>MATHS 340 - Real and Complex Calculus</h3>
+            <p class="truncated-text">
+            Calculus plays a fundamental role in mathematics, answering deep theoretical problems and allowing us to solve very practical problems. This course extends the ideas of calculus to two and higher dimensions, showing how to calculate integrals and derivatives in higher dimensions and exploring special relationships between integrals of different dimensions. It also extends calculus to complex variables.  
+            </p>
+        </a>
+		
+
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20361" class="grid-cell" target="_blank">
+            <h3>MATHS 361 - Partial Differential Equations</h3>
+            <p class="truncated-text">
+           Partial differential equations (PDEs) are used to model many important applications of phenomena in the real world such as electric fields, diffusion and wave propagation. Covers linear PDEs, analytical methods for their solution and weak solutions.   
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20362" class="grid-cell" target="_blank">
+            <h3>MATHS 362 - Methods in Applied Mathematics</h3>
+            <p class="truncated-text">
+           Covers a selection of techniques to analyse differential equations including the method of characteristics and asymptotic analysis. These methods are fundamental in the analysis of traffic flows, shocks and fluid flows. Introduces foundational concepts to quantify uncertainty in parameters of differential equations and is recommended for students intending to advance in Applied Mathematics. 
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20363" class="grid-cell" target="_blank">
+            <h3>MATHS 363 - Advanced Computational Mathematics</h3>
+            <p class="truncated-text">
+           Finite element methods, calculus of variations and control theory are key mathematical tools used to model, compute approximations to model solutions and to understand the control of real-world phenomena. These topics share the same mathematical foundations and can all be described as variational methods. The course offers advanced techniques to handle complicated geometries and optimise desired objectives in applications modelled using differential equations.  
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20399" class="grid-cell" target="_blank">
+            <h3>MATHS 399 - Capstone: Mathematics</h3>
+            <p class="truncated-text">
+           An exploration of the role of mathematics in society and culture, and the activities performed by mathematicians as teachers, critics and innovators. Students will develop their skills in communication, critical thinking, teaching and creative problem solving.  
+            </p>
+        </a>
+        
+		<!-- THE ROW BREAK -->
+        <!-- This forces whatever comes next to start on a new line -->
+        <div class="row-break"></div>
+	
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20334" class="grid-cell" target="_blank">
+            <h3>MATHS 334/MATHS 734 - Algebraic Geometry</h3>
+            <p class="truncated-text">
+            Algebraic geometry is a branch of mathematics studying zeros of polynomials. The fundamental objects in algebraic geometry are algebraic varieties i.e., solution sets of systems of polynomial equations.
+            </p>
+        </a>	
+	
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20341" class="grid-cell" target="_blank">
+            <h3>MATHS 341/MATHS 740 - Complex Analysis</h3>
+            <p class="truncated-text">
+           Explores functions of one complex variable, including Cauchy’s integral formula, the index formula, Laurent series and the residue theorem. Many applications are given including a three-line proof of the fundamental theorem of algebra. Complex analysis is used extensively in engineering, physics and mathematics.  
+            </p>
+        </a>
+        
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20350" class="grid-cell" target="_blank">
+            <h3>MATHS 350/MATHS 750 - Topology</h3>
+            <p class="truncated-text">
+           Aspects of point-set, set-theoretic and algebraic topology including: properties and construction of topological spaces, continuous functions, axioms of separation, countability, connectivity and compactness, metrisation, covering spaces, the fundamental group and homology theory.  
+            </p>
+        </a>
+        
+
+		<!-- THE ROW BREAK -->
+        <!-- This forces whatever comes next to start on a new line -->
+        <div class="row-break"></div>
+		
+		
+
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20701" class="grid-cell" target="_blank">
+            <h3>MATHS 701 - Introduction to Research in Mathematics Education</h3>
+            <p class="truncated-text">
+           What is Mathematics Education research, and how can it inform practice? This course introduces a range of skills and methods for conducting and critically consuming research in mathematics education. Students will explore issues and techniques in Mathematics Education research as they design their own research studies to inform their teaching and learning practice.  
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20702" class="grid-cell" target="_blank">
+            <h3>MATHS 702 - Mathematical Processes in the Curriculum</h3>
+            <p class="truncated-text">
+           Historically, mathematics curricula have emphasised the what of mathematics (content), at the expense of considering the how. This course uses hands-on experiences and research literature to explore how to teach, learn and do mathematics through processes such as communication, modelling, problem solving and proving.  
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20703" class="grid-cell" target="_blank">
+            <h3>MATHS 703 - What Can Be More Practical Than a Good Theory?</h3>
+            <p class="truncated-text">
+          An analysis of theoretical perspectives that inform research in mathematics education, with a focus on learning theories, both social and psychological, and their implications for teaching and learning in mathematics.  
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20705" class="grid-cell" target="_blank">
+            <h3>MATHS 705 - Contemporary Issues in Mathematics Education</h3>
+            <p class="truncated-text">
+          This course explores contemporary topics in mathematics education research and their impact on teaching and learning. Students will investigate and critically examine research and scholarly literature, and consider the implications of current knowledge for their own practice.  
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20706" class="grid-cell" target="_blank">
+            <h3>MATHS 706 - Technology and Mathematics Education</h3>
+            <p class="truncated-text">
+          Practical and theoretical perspectives on ways that technology can enhance teaching and learning of mathematics. Students will consider and critically examine affordances, constraints and obstacles in the use of technology.  
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20712" class="grid-cell" target="_blank">
+            <h3>MATHS 712 - Teaching and Learning in Algebra</h3>
+            <p class="truncated-text">
+          Recent theoretical perspectives on the teaching and learning of school and university mathematics are linked to the learning of either calculus or algebra. The focus is on the mathematics content, applications, and effective learning at school and university. Students taking this course should normally have studied mathematics or statistics at 200 level.  
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20713" class="grid-cell" target="_blank">
+            <h3>MATHS 713 - Logic and Set Theory</h3>
+            <p class="truncated-text">
+          A study of the foundations of pure mathematics, formalising the notions of a 'mathematical proof' and 'mathematical structure' through predicate calculus and model theory. It includes a study of axiomatic set theory.  
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20714" class="grid-cell" target="_blank">
+            <h3>MATHS 714 - Number Theory</h3>
+            <p class="truncated-text">
+          A broad introduction to various aspects of elementary, algebraic and computational number theory and its applications, including primality testing and cryptography. 
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20715" class="grid-cell" target="_blank">
+            <h3>MATHS 715 - Graph Theory and Combinatorics</h3>
+            <p class="truncated-text">
+         A study of combinatorial graphs (networks), designs and codes, illustrating their application and importance in other branches of mathematics and computer science.
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20720" class="grid-cell" target="_blank">
+            <h3>MATHS 720 - Group Theory</h3>
+            <p class="truncated-text">
+	        A  study of groups focusing on basic structural properties, presentations, automorphisms and actions on sets, illustrating their fundamental role in the study of symmetry (for example in crystal structures in chemistry and physics), topological spaces, and manifolds.
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20721" class="grid-cell" target="_blank">
+            <h3>MATHS 721 - Representations and Structure of Algebras and Groups</h3>
+            <p class="truncated-text">
+	        Representation theory studies properties of abstract groups and algebras by representing their elements as linear transformations of vector spaces or matrices, thus reducing many problems about the structures to linear algebra, a well-understood theory.
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20725" class="grid-cell" target="_blank">
+            <h3>MATHS 725 - Lie Groups and Lie Algebras</h3>
+            <p class="truncated-text">
+	        Symmetries and invariants play a fundamental role in mathematics. Especially important in their study are the Lie groups and the related structures called Lie algebras. These structures have played a pivotal role in many areas, from the theory of differential equations to the classification of elementary particles. Strongly recommended for students advancing in theoretical physics and pure mathematics.
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20730" class="grid-cell" target="_blank">
+            <h3>MATHS 730 - Measure Theory and Integration</h3>
+            <p class="truncated-text">
+	        Presents the modern elegant theory of integration as developed by Riemann and Lebesgue. This course includes powerful theorems for the interchange of integrals and limits, allowing very general functions to be integrated, and illustrates how the subject is both an essential tool for analysis and a critical foundation for the theory of probability.
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20731" class="grid-cell" target="_blank">
+            <h3>MATHS 731 - Functional Analysis</h3>
+            <p class="truncated-text">
+	        Provides the mathematical foundations behind some of the techniques used in applied mathematics and mathematical physics; it explores how many phenomena in physics can be described by the solution of a partial differential equation, for example the heat equation, the wave equation and Schrödinger's equation.
+            </p>
+        </a>
+		
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20735" class="grid-cell" target="_blank">
+            <h3>MATHS 735 - Analysis on Manifolds and Differential Geometry</h3>
+            <p class="truncated-text">
+	        Studies surfaces and their generalisations, smooth manifolds, and the interaction between geometry, analysis and topology; it is a central tool in many areas of mathematics, physics and engineering. Topics include Stokes' theorem on manifolds and the celebrated Gauss Bonnet theorem. 
+            </p>
+        </a>
+		
+		
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20761" class="grid-cell" target="_blank">
+            <h3>MATHS 761 - Dynamical Systems</h3>
+            <p class="truncated-text">
+	        Mathematical models of systems that change are frequently written in the form of nonlinear differential equations, but it is usually not possible to write down explicit solutions to these equations. This course covers analytical and numerical techniques that are useful for determining the qualitative properties of solutions to nonlinear differential equations.  
+            </p>
+        </a>
+		
+
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20763" class="grid-cell" target="_blank">
+            <h3>MATHS 763 - Advanced Partial Differential Equations</h3>
+            <p class="truncated-text">
+	        A study of advanced exact and numerical methods for both linear and non-linear partial differential equations. 
+            </p>
+        </a>
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20765" class="grid-cell" target="_blank">
+            <h3>MATHS 765 - Mathematical Modelling</h3>
+            <p class="truncated-text">
+	        Advanced topics in mathematical modelling, including selected topics in a range of application areas, principally taken from the physical and biological sciences.
+            </p>
+        </a>
+			
+
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20767" class="grid-cell" target="_blank">
+            <h3>MATHS 767 - Inverse Problems and Stochastic Differential Equations</h3>
+            <p class="truncated-text">
+	        Covers stochastic differential equations and inverse problems, including: continuous time processes, random walks and Wiener processes, Itō calculus, and applications of SDEs, Hilbert spaces and linear operator theory, singular value decomposition and pseudoinverses, Tikhonov regularisation, nonlinear problems and iterative methods.
+            </p>
+        </a>
+		
+		
+        <a href="https://study.auckland.ac.nz/ords/r/uoa/catalogue/course?p6_code=MATHS%20770" class="grid-cell" target="_blank">
+            <h3>MATHS 770 - Advanced Numerical Analysis</h3>
+            <p class="truncated-text">
+	        Covers the use, implementation and analysis of efficient and reliable numerical algorithms for solving several classes of mathematical problems. The course assumes students have done an undergraduate course in numerical methods and can use Matlab or other high-level computational language.
+            </p>
+        </a>
+		
+    </div>
+
+</body>
+</html>
